@@ -1,15 +1,17 @@
 # Family Charades
 
-Three gameplay buttons: Kids, Easy, Hard. Each tap reveals one random clue for silent acting (no drawing, talking, singing or sounds). No timers, teams, scoring, accounts or analytics.
+Three buttons: Kids, Easy, Hard. Announce the prominent category before silently acting the clue. No timers, scores, accounts or analytics. No arbitrary character-plus-action combinations.
 
-## Library v2
+## Library v3
 
-Exactly 1,000 unique normalized IDs. {"kids":270,"easy":432,"hard":298}. Categories: {"animals":175,"characters":120,"movies_tv":142,"songs":161,"people":113,"actions":289}. Removed all 139 arbitrary character/animal-plus-action combinations and replaced them with standalone actions. Some adult songs and films may be less universally familiar; recognition and age tags are editorial estimates.
+2,000 unique normalized IDs. Difficulty counts: {"kids":634,"easy":864,"hard":502}. Category counts: {"animals":175,"characters":120,"movies_tv":346,"songs":161,"people":113,"actions":392,"objects":282,"food":197,"places":140,"sports":74}. One clue per card, with difficulty, age recommendation, category, subcategory and tags. New categories include objects, foods, places and sports. Recognition and age recommendations are editorial estimates, not empirically validated.
 
-Each card has id, prompt, difficulty, category, subcategory, age_min, and tags. Edit library.json and run `node build.mjs` to update the embedded library in index.html.
+Edit library.json and run node build.mjs to update the embedded snapshot.
 
-## Mobile and hosting
+## History
 
-Responsive iOS/Android layout with large touch targets, safe-area insets, landscape and dark mode. History persists on the same browser/origin when local storage is available; simultaneous independent devices do not share history. To reset history, clear the site's browser data. Deploy main / root via GitHub Pages.
+Version 3 starts with fresh counters using a new local-storage key. History is local to the current browser and origin; it is not synchronized across devices. Clear site data to reset manually. The site is static and has no backend.
+
+Responsive mobile interface with safe-area support, landscape and dark mode.
 
 Play: https://wrgr.github.io/charades/
