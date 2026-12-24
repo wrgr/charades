@@ -1,7 +1,7 @@
 {
-  "version": 1,
+  "version": 2,
   "count": 1000,
-  "description": "Family charades: familiar standalone prompts and physical acting scenarios. Difficulty reflects intended acting challenge; ages are approximate.",
+  "description": "Family charades for silent acting. One clue per card: person, character, screen title, song, animal, or familiar physical action. No arbitrary character-plus-action combinations.",
   "cards": [
     {
       "id": "dog",
@@ -9265,4484 +9265,4349 @@
       "id": "brushingyourteeth",
       "prompt": "Brushing your teeth",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "eatingspaghetti",
       "prompt": "Eating spaghetti",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tyingyourshoes",
       "prompt": "Tying your shoes",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "openingapresent",
       "prompt": "Opening a present",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "buildingasnowman",
       "prompt": "Building a snowman",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
         "scenario",
-        "christmas"
+        "christmas",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "blowingoutbirthdaycandles",
       "prompt": "Blowing out birthday candles",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "jumpingrope",
       "prompt": "Jumping rope",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "ridingabicycle",
       "prompt": "Riding a bicycle",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "flyingakite",
       "prompt": "Flying a kite",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "makingasandwich",
       "prompt": "Making a sandwich",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "eatingicecream",
       "prompt": "Eating ice cream",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "playinghideandseek",
       "prompt": "Playing hide and seek",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "buildingasandcastle",
       "prompt": "Building a sandcastle",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "washingyourhands",
       "prompt": "Washing your hands",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "gettingdressed",
       "prompt": "Getting dressed",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "puttingonsocks",
       "prompt": "Putting on socks",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "catchingaball",
       "prompt": "Catching a ball",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "kickingasoccerball",
       "prompt": "Kicking a soccer ball",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "walkingadog",
       "prompt": "Walking a dog",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "feedingababy",
       "prompt": "Feeding a baby",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "playingthepiano",
       "prompt": "Playing the piano",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "playingthedrums",
       "prompt": "Playing the drums",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "takingabath",
       "prompt": "Taking a bath",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "goingtosleep",
       "prompt": "Going to sleep",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "wakinguplate",
       "prompt": "Waking up late",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "readingabook",
       "prompt": "Reading a book",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "drawingapicture",
       "prompt": "Drawing a picture",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "paintingawall",
       "prompt": "Painting a wall",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "diggingahole",
       "prompt": "Digging a hole",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "climbingatree",
       "prompt": "Climbing a tree",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "pickingflowers",
       "prompt": "Picking flowers",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "blowingbubbles",
       "prompt": "Blowing bubbles",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "pushingashoppingcart",
       "prompt": "Pushing a shopping cart",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "carryingaheavybox",
       "prompt": "Carrying a heavy box",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "swimmingunderwater",
       "prompt": "Swimming underwater",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "doingacartwheel",
       "prompt": "Doing a cartwheel",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "hulahooping",
       "prompt": "Hula hooping",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "bouncingabasketball",
       "prompt": "Bouncing a basketball",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "playingtheguitar",
       "prompt": "Playing the guitar",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "eatingabanana",
       "prompt": "Eating a banana",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "peelinganorange",
       "prompt": "Peeling an orange",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "makingpancakes",
       "prompt": "Making pancakes",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "decoratingachristmastree",
       "prompt": "Decorating a Christmas tree",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
         "scenario",
-        "christmas"
+        "christmas",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "wrappingagift",
       "prompt": "Wrapping a gift",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "ridingahorse",
       "prompt": "Riding a horse",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "rowingaboat",
       "prompt": "Rowing a boat",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "goingfishing",
       "prompt": "Going fishing",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "makingapizza",
       "prompt": "Making a pizza",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "eatingpopcorn",
       "prompt": "Eating popcorn",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "flyinglikeabird",
       "prompt": "Flying like a bird",
       "difficulty": "kids",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoopenastuckjar",
       "prompt": "Trying to open a stuck jar",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "gettingcaughtintherain",
       "prompt": "Getting caught in the rain",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "changingaflattire",
       "prompt": "Changing a flat tire",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "takingaselfie",
       "prompt": "Taking a selfie",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "walkingonatightrope",
       "prompt": "Walking on a tightrope",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "droppingyourphone",
       "prompt": "Dropping your phone",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "steppingonalegobrick",
       "prompt": "Stepping on a LEGO brick",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "gettingahaircut",
       "prompt": "Getting a haircut",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingonshoes",
       "prompt": "Trying on shoes",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "puttingupatent",
       "prompt": "Putting up a tent",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "carryingtoomanygroceries",
       "prompt": "Carrying too many groceries",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "chasingabus",
       "prompt": "Chasing a bus",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtocatchafly",
       "prompt": "Trying to catch a fly",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "gettingintoasleepingbag",
       "prompt": "Getting into a sleeping bag",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "losingyourkeys",
       "prompt": "Losing your keys",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "wrappinganawkwardpresent",
       "prompt": "Wrapping an awkward present",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "makingacupoftea",
       "prompt": "Making a cup of tea",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "pouringabowlofcereal",
       "prompt": "Pouring a bowl of cereal",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "carryingasleepingbaby",
       "prompt": "Carrying a sleeping baby",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoblowupaballoon",
       "prompt": "Trying to blow up a balloon",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "puttingonsunscreen",
       "prompt": "Putting on sunscreen",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "gettingashotatthedoctor",
       "prompt": "Getting a shot at the doctor",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "gettingyourearspierced",
       "prompt": "Getting your ears pierced",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoopenanumbrella",
       "prompt": "Trying to open an umbrella",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "takingoutthetrash",
       "prompt": "Taking out the trash",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "cleaningawindow",
       "prompt": "Cleaning a window",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "moppingthefloor",
       "prompt": "Mopping the floor",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "vacuumingunderacouch",
       "prompt": "Vacuuming under a couch",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "ironingashirt",
       "prompt": "Ironing a shirt",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "foldinglaundry",
       "prompt": "Folding laundry",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "walkingagainstthewind",
       "prompt": "Walking against the wind",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtocatchafish",
       "prompt": "Trying to catch a fish",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "gettingstuckintraffic",
       "prompt": "Getting stuck in traffic",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "takingacoldshower",
       "prompt": "Taking a cold shower",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "walkingbarefootonhotsand",
       "prompt": "Walking barefoot on hot sand",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "eatingsomethingveryspicy",
       "prompt": "Eating something very spicy",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoreachahighshelf",
       "prompt": "Trying to reach a high shelf",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "ridingarollercoaster",
       "prompt": "Riding a roller coaster",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "gettingdizzyonamerrygoround",
       "prompt": "Getting dizzy on a merry-go-round",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "playingtugofwar",
       "prompt": "Playing tug of war",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "makingasnowangel",
       "prompt": "Making a snow angel",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "hittingapinata",
       "prompt": "Hitting a piñata",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "openingachampagnebottle",
       "prompt": "Opening a champagne bottle",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtofindyourglasses",
       "prompt": "Trying to find your glasses",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoputaduvetcoveron",
       "prompt": "Trying to put a duvet cover on",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "playingavideogame",
       "prompt": "Playing a video game",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "makingapaperairplane",
       "prompt": "Making a paper airplane",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtocatchasnowflake",
       "prompt": "Trying to catch a snowflake",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "takingafamilyphoto",
       "prompt": "Taking a family photo",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "packingasuitcase",
       "prompt": "Packing a suitcase",
       "difficulty": "easy",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoquietlyopenabagofchips",
       "prompt": "Trying to quietly open a bag of chips",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "gettinglockedoutofyourhouse",
       "prompt": "Getting locked out of your house",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoputacatinacarrier",
       "prompt": "Trying to put a cat in a carrier",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "walkingthroughaspiderweb",
       "prompt": "Walking through a spiderweb",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "realizingyouforgotyourpassport",
       "prompt": "Realizing you forgot your passport",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "pretendingtoknowhowtodance",
       "prompt": "Pretending to know how to dance",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtotakeaphotoofamovingbaby",
       "prompt": "Trying to take a photo of a moving baby",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "eatingsouponabumpybus",
       "prompt": "Eating soup on a bumpy bus",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoparallelpark",
       "prompt": "Trying to parallel park",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtosneakdownstairsonchristmasmorning",
       "prompt": "Trying to sneak downstairs on Christmas morning",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
         "scenario",
-        "christmas"
+        "christmas",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoassemblefurniturewithoutinstructions",
       "prompt": "Trying to assemble furniture without instructions",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "fallingasleepduringamovie",
       "prompt": "Falling asleep during a movie",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtotakeagroupselfie",
       "prompt": "Trying to take a group selfie",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtocatcharunawayshoppingcart",
       "prompt": "Trying to catch a runaway shopping cart",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "puttingonawetsuit",
       "prompt": "Putting on a wetsuit",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtofoldafittedsheet",
       "prompt": "Trying to fold a fitted sheet",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "accidentallyputtingsaltinyourcoffee",
       "prompt": "Accidentally putting salt in your coffee",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtowalkaverystrongdog",
       "prompt": "Trying to walk a very strong dog",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoeatanicecreambeforeitmelts",
       "prompt": "Trying to eat an ice cream before it melts",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "searchingforalostcontactlens",
       "prompt": "Searching for a lost contact lens",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "gettingyoursleevecaughtinadoor",
       "prompt": "Getting your sleeve caught in a door",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtocarryagiantbirthdaycake",
       "prompt": "Trying to carry a giant birthday cake",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtokeepasurprisepartysecret",
       "prompt": "Trying to keep a surprise party secret",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtountangleheadphones",
       "prompt": "Trying to untangle headphones",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtocatchafallingstackofbooks",
       "prompt": "Trying to catch a falling stack of books",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtogetcomfortableonanairplane",
       "prompt": "Trying to get comfortable on an airplane",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtowalkinoversizedshoes",
       "prompt": "Trying to walk in oversized shoes",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtofindyourseatinadarkcinema",
       "prompt": "Trying to find your seat in a dark cinema",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtotakeoffatightring",
       "prompt": "Trying to take off a tight ring",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoputatoddlertosleep",
       "prompt": "Trying to put a toddler to sleep",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoeatnoodleswithchopsticks",
       "prompt": "Trying to eat noodles with chopsticks",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtobalanceonamovingtrain",
       "prompt": "Trying to balance on a moving train",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoopenadoorwithfullhands",
       "prompt": "Trying to open a door with full hands",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoputablanketonasleepingdog",
       "prompt": "Trying to put a blanket on a sleeping dog",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtostopasneeze",
       "prompt": "Trying to stop a sneeze",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtocleanupspilledmilk",
       "prompt": "Trying to clean up spilled milk",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoputonashirtinsideout",
       "prompt": "Trying to put on a shirt inside out",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtocatcharunawayballoon",
       "prompt": "Trying to catch a runaway balloon",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtokeepahatoninthewind",
       "prompt": "Trying to keep a hat on in the wind",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtosqueezetoothpastefromanemptytube",
       "prompt": "Trying to squeeze toothpaste from an empty tube",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtocloseanoverpackedsuitcase",
       "prompt": "Trying to close an overpacked suitcase",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtogetakiteoutofatree",
       "prompt": "Trying to get a kite out of a tree",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtowalkonaslipperyfloor",
       "prompt": "Trying to walk on a slippery floor",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtocarryatowerofpresents",
       "prompt": "Trying to carry a tower of presents",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoreadamapupsidedown",
       "prompt": "Trying to read a map upside down",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtomakeapancakeflip",
       "prompt": "Trying to make a pancake flip",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoputaleashonanexciteddog",
       "prompt": "Trying to put a leash on an excited dog",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtophotographabutterfly",
       "prompt": "Trying to photograph a butterfly",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoquietlyeatacrunchyapple",
       "prompt": "Trying to quietly eat a crunchy apple",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
       "id": "tryingtoavoidsteppinginpuddles",
       "prompt": "Trying to avoid stepping in puddles",
       "difficulty": "hard",
-      "category": "people",
+      "category": "actions",
       "subcategory": "everyday-action",
       "age_min": 12,
       "tags": [
         "family-friendly",
-        "people",
         "everyday-action",
         "physical-comedy",
-        "scenario"
+        "scenario",
+        "actions",
+        "physical-action"
       ]
     },
     {
-      "id": "monkeydancing",
-      "prompt": "Monkey dancing",
+      "id": "clappingyourhands",
+      "prompt": "Clapping your hands",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "monkeysleeping",
-      "prompt": "Monkey sleeping",
+      "id": "sneezing",
+      "prompt": "Sneezing",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "monkeyeating",
-      "prompt": "Monkey eating",
+      "id": "yawning",
+      "prompt": "Yawning",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "monkeyjumping",
-      "prompt": "Monkey jumping",
+      "id": "crying",
+      "prompt": "Crying",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "monkeytakingabath",
-      "prompt": "Monkey taking a bath",
+      "id": "laughing",
+      "prompt": "Laughing",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "elephantdancing",
-      "prompt": "Elephant dancing",
+      "id": "hoppingononefoot",
+      "prompt": "Hopping on one foot",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "elephantsleeping",
-      "prompt": "Elephant sleeping",
+      "id": "skipping",
+      "prompt": "Skipping",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "elephanteating",
-      "prompt": "Elephant eating",
+      "id": "marching",
+      "prompt": "Marching",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "elephantjumping",
-      "prompt": "Elephant jumping",
+      "id": "crawling",
+      "prompt": "Crawling",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "elephanttakingabath",
-      "prompt": "Elephant taking a bath",
+      "id": "tiptoeing",
+      "prompt": "Tiptoeing",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "penguindancing",
-      "prompt": "Penguin dancing",
+      "id": "stretching",
+      "prompt": "Stretching",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "penguinsleeping",
-      "prompt": "Penguin sleeping",
+      "id": "wavinggoodbye",
+      "prompt": "Waving goodbye",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "penguineating",
-      "prompt": "Penguin eating",
+      "id": "givingahug",
+      "prompt": "Giving a hug",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "penguinjumping",
-      "prompt": "Penguin jumping",
+      "id": "shakinghands",
+      "prompt": "Shaking hands",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "penguintakingabath",
-      "prompt": "Penguin taking a bath",
+      "id": "combingyourhair",
+      "prompt": "Combing your hair",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "dogdancing",
-      "prompt": "Dog dancing",
+      "id": "washingyourhair",
+      "prompt": "Washing your hair",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "dogsleeping",
-      "prompt": "Dog sleeping",
+      "id": "dryingyourhair",
+      "prompt": "Drying your hair",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "dogeating",
-      "prompt": "Dog eating",
+      "id": "puttingonahat",
+      "prompt": "Putting on a hat",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "dogjumping",
-      "prompt": "Dog jumping",
+      "id": "puttingonacoat",
+      "prompt": "Putting on a coat",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "dogtakingabath",
-      "prompt": "Dog taking a bath",
+      "id": "zippingupajacket",
+      "prompt": "Zipping up a jacket",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "catdancing",
-      "prompt": "Cat dancing",
+      "id": "buttoningashirt",
+      "prompt": "Buttoning a shirt",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "catsleeping",
-      "prompt": "Cat sleeping",
+      "id": "puttingonsunglasses",
+      "prompt": "Putting on sunglasses",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "cateating",
-      "prompt": "Cat eating",
+      "id": "drinkingthroughastraw",
+      "prompt": "Drinking through a straw",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "catjumping",
-      "prompt": "Cat jumping",
+      "id": "eatinganapple",
+      "prompt": "Eating an apple",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "cattakingabath",
-      "prompt": "Cat taking a bath",
+      "id": "eatingawatermelon",
+      "prompt": "Eating a watermelon",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "rabbitdancing",
-      "prompt": "Rabbit dancing",
+      "id": "eatingalollipop",
+      "prompt": "Eating a lollipop",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "rabbitsleeping",
-      "prompt": "Rabbit sleeping",
+      "id": "chewinggum",
+      "prompt": "Chewing gum",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "rabbiteating",
-      "prompt": "Rabbit eating",
+      "id": "eatingacookie",
+      "prompt": "Eating a cookie",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "rabbitjumping",
-      "prompt": "Rabbit jumping",
+      "id": "eatingahamburger",
+      "prompt": "Eating a hamburger",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "rabbittakingabath",
-      "prompt": "Rabbit taking a bath",
+      "id": "eatingataco",
+      "prompt": "Eating a taco",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "beardancing",
-      "prompt": "Bear dancing",
+      "id": "eatingahotdog",
+      "prompt": "Eating a hot dog",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "bearsleeping",
-      "prompt": "Bear sleeping",
+      "id": "lickinganicecreamcone",
+      "prompt": "Licking an ice cream cone",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "beareating",
-      "prompt": "Bear eating",
+      "id": "crackinganegg",
+      "prompt": "Cracking an egg",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "bearjumping",
-      "prompt": "Bear jumping",
+      "id": "stirringabowl",
+      "prompt": "Stirring a bowl",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "beartakingabath",
-      "prompt": "Bear taking a bath",
+      "id": "rollingoutdough",
+      "prompt": "Rolling out dough",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "liondancing",
-      "prompt": "Lion dancing",
+      "id": "pouringaglassofmilk",
+      "prompt": "Pouring a glass of milk",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "lionsleeping",
-      "prompt": "Lion sleeping",
+      "id": "sweepingthefloor",
+      "prompt": "Sweeping the floor",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "lioneating",
-      "prompt": "Lion eating",
+      "id": "washingdishes",
+      "prompt": "Washing dishes",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "lionjumping",
-      "prompt": "Lion jumping",
+      "id": "makingthebed",
+      "prompt": "Making the bed",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "liontakingabath",
-      "prompt": "Lion taking a bath",
+      "id": "wateringplants",
+      "prompt": "Watering plants",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "duckdancing",
-      "prompt": "Duck dancing",
+      "id": "rakingleaves",
+      "prompt": "Raking leaves",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "ducksleeping",
-      "prompt": "Duck sleeping",
+      "id": "shovelingsnow",
+      "prompt": "Shoveling snow",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "duckeating",
-      "prompt": "Duck eating",
+      "id": "hammeringanail",
+      "prompt": "Hammering a nail",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "duckjumping",
-      "prompt": "Duck jumping",
+      "id": "usingscissors",
+      "prompt": "Using scissors",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "ducktakingabath",
-      "prompt": "Duck taking a bath",
+      "id": "writingaletter",
+      "prompt": "Writing a letter",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "frogdancing",
-      "prompt": "Frog dancing",
+      "id": "sharpeningapencil",
+      "prompt": "Sharpening a pencil",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "frogsleeping",
-      "prompt": "Frog sleeping",
+      "id": "erasingamistake",
+      "prompt": "Erasing a mistake",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "frogeating",
-      "prompt": "Frog eating",
+      "id": "coloringapicture",
+      "prompt": "Coloring a picture",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "frogjumping",
-      "prompt": "Frog jumping",
+      "id": "takingapicture",
+      "prompt": "Taking a picture",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "frogtakingabath",
-      "prompt": "Frog taking a bath",
+      "id": "dialingaphone",
+      "prompt": "Dialing a phone",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "dinosaurdancing",
-      "prompt": "Dinosaur dancing",
+      "id": "knockingonadoor",
+      "prompt": "Knocking on a door",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "dinosaursleeping",
-      "prompt": "Dinosaur sleeping",
+      "id": "ringingadoorbell",
+      "prompt": "Ringing a doorbell",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "dinosaureating",
-      "prompt": "Dinosaur eating",
+      "id": "openingawindow",
+      "prompt": "Opening a window",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "dinosaurjumping",
-      "prompt": "Dinosaur jumping",
+      "id": "pullingawagon",
+      "prompt": "Pulling a wagon",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "dinosaurtakingabath",
-      "prompt": "Dinosaur taking a bath",
+      "id": "pushingastroller",
+      "prompt": "Pushing a stroller",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "giraffedancing",
-      "prompt": "Giraffe dancing",
+      "id": "buildingwithlego",
+      "prompt": "Building with LEGO",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "giraffesleeping",
-      "prompt": "Giraffe sleeping",
+      "id": "stackingblocks",
+      "prompt": "Stacking blocks",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "giraffeeating",
-      "prompt": "Giraffe eating",
+      "id": "puttingtogetherapuzzle",
+      "prompt": "Putting together a puzzle",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "giraffejumping",
-      "prompt": "Giraffe jumping",
+      "id": "playinghopscotch",
+      "prompt": "Playing hopscotch",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "giraffetakingabath",
-      "prompt": "Giraffe taking a bath",
+      "id": "playingtag",
+      "prompt": "Playing tag",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "kangaroodancing",
-      "prompt": "Kangaroo dancing",
+      "id": "playingcatch",
+      "prompt": "Playing catch",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "kangaroosleeping",
-      "prompt": "Kangaroo sleeping",
+      "id": "throwingafrisbee",
+      "prompt": "Throwing a frisbee",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "kangarooeating",
-      "prompt": "Kangaroo eating",
+      "id": "playingbowling",
+      "prompt": "Playing bowling",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "kangaroojumping",
-      "prompt": "Kangaroo jumping",
+      "id": "sledding",
+      "prompt": "Sledding",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "kangarootakingabath",
-      "prompt": "Kangaroo taking a bath",
+      "id": "iceskating",
+      "prompt": "Ice skating",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "chickendancing",
-      "prompt": "Chicken dancing",
+      "id": "rollerskating",
+      "prompt": "Roller skating",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "chickensleeping",
-      "prompt": "Chicken sleeping",
+      "id": "doingasomersault",
+      "prompt": "Doing a somersault",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "chickeneating",
-      "prompt": "Chicken eating",
+      "id": "divingintoapool",
+      "prompt": "Diving into a pool",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "chickenjumping",
-      "prompt": "Chicken jumping",
+      "id": "doingjumpingjacks",
+      "prompt": "Doing jumping jacks",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "chickentakingabath",
-      "prompt": "Chicken taking a bath",
+      "id": "doingpushups",
+      "prompt": "Doing push-ups",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "horsedancing",
-      "prompt": "Horse dancing",
+      "id": "liftingaheavyweight",
+      "prompt": "Lifting a heavy weight",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "horsesleeping",
-      "prompt": "Horse sleeping",
+      "id": "playingatrumpet",
+      "prompt": "Playing a trumpet",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "horseeating",
-      "prompt": "Horse eating",
+      "id": "playingaflute",
+      "prompt": "Playing a flute",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "horsejumping",
-      "prompt": "Horse jumping",
+      "id": "playingaviolin",
+      "prompt": "Playing a violin",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "horsetakingabath",
-      "prompt": "Horse taking a bath",
+      "id": "playingatambourine",
+      "prompt": "Playing a tambourine",
       "difficulty": "kids",
-      "category": "animals",
-      "subcategory": "animal-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 5,
       "tags": [
         "family-friendly",
-        "animals",
-        "animal-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "santaclausbrushingtheirteeth",
-      "prompt": "Santa Claus brushing their teeth",
+      "id": "walkingabalancebeam",
+      "prompt": "Walking a balance beam",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound",
-        "christmas"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "santaclausplayingsoccer",
-      "prompt": "Santa Claus playing soccer",
+      "id": "juggling",
+      "prompt": "Juggling",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound",
-        "christmas"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "santaclausridingabicycle",
-      "prompt": "Santa Claus riding a bicycle",
+      "id": "throwingaboomerang",
+      "prompt": "Throwing a boomerang",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound",
-        "christmas"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "santaclauseatingspaghetti",
-      "prompt": "Santa Claus eating spaghetti",
+      "id": "doingahandstand",
+      "prompt": "Doing a handstand",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound",
-        "christmas"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "santaclausopeningapresent",
-      "prompt": "Santa Claus opening a present",
+      "id": "doingabackflip",
+      "prompt": "Doing a backflip",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound",
-        "christmas"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "santaclausmakingapizza",
-      "prompt": "Santa Claus making a pizza",
+      "id": "limbodancing",
+      "prompt": "Limbo dancing",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound",
-        "christmas"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "santaclaustakingaselfie",
-      "prompt": "Santa Claus taking a selfie",
+      "id": "moonwalking",
+      "prompt": "Moonwalking",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound",
-        "christmas"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "spidermanbrushingtheirteeth",
-      "prompt": "Spider-Man brushing their teeth",
+      "id": "breakdancing",
+      "prompt": "Breakdancing",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "spidermanplayingsoccer",
-      "prompt": "Spider-Man playing soccer",
+      "id": "tapdancing",
+      "prompt": "Tap dancing",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "spidermanridingabicycle",
-      "prompt": "Spider-Man riding a bicycle",
+      "id": "doingtherobotdance",
+      "prompt": "Doing the robot dance",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "spidermaneatingspaghetti",
-      "prompt": "Spider-Man eating spaghetti",
+      "id": "doingamagictrick",
+      "prompt": "Doing a magic trick",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "spidermanopeningapresent",
-      "prompt": "Spider-Man opening a present",
+      "id": "skippingstones",
+      "prompt": "Skipping stones",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "spidermanmakingapizza",
-      "prompt": "Spider-Man making a pizza",
+      "id": "playingdarts",
+      "prompt": "Playing darts",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "spidermantakingaselfie",
-      "prompt": "Spider-Man taking a selfie",
+      "id": "playingtabletennis",
+      "prompt": "Playing table tennis",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "batmanbrushingtheirteeth",
-      "prompt": "Batman brushing their teeth",
+      "id": "playingbadminton",
+      "prompt": "Playing badminton",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "batmanplayingsoccer",
-      "prompt": "Batman playing soccer",
+      "id": "playingpool",
+      "prompt": "Playing pool",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "batmanridingabicycle",
-      "prompt": "Batman riding a bicycle",
+      "id": "playingfoosball",
+      "prompt": "Playing foosball",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "batmaneatingspaghetti",
-      "prompt": "Batman eating spaghetti",
+      "id": "shootingabasketballfreethrow",
+      "prompt": "Shooting a basketball free throw",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "batmanopeningapresent",
-      "prompt": "Batman opening a present",
+      "id": "servingavolleyball",
+      "prompt": "Serving a volleyball",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "batmanmakingapizza",
-      "prompt": "Batman making a pizza",
+      "id": "takingapenaltykick",
+      "prompt": "Taking a penalty kick",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "batmantakingaselfie",
-      "prompt": "Batman taking a selfie",
+      "id": "catchingabaseball",
+      "prompt": "Catching a baseball",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "supermariobrushingtheirteeth",
-      "prompt": "Super Mario brushing their teeth",
+      "id": "swingingagolfclub",
+      "prompt": "Swinging a golf club",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "supermarioplayingsoccer",
-      "prompt": "Super Mario playing soccer",
+      "id": "throwingajavelin",
+      "prompt": "Throwing a javelin",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "supermarioridingabicycle",
-      "prompt": "Super Mario riding a bicycle",
+      "id": "doingthehighjump",
+      "prompt": "Doing the high jump",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "supermarioeatingspaghetti",
-      "prompt": "Super Mario eating spaghetti",
+      "id": "doingthelongjump",
+      "prompt": "Doing the long jump",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "supermarioopeningapresent",
-      "prompt": "Super Mario opening a present",
+      "id": "runningamarathon",
+      "prompt": "Running a marathon",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "supermariomakingapizza",
-      "prompt": "Super Mario making a pizza",
+      "id": "hurdling",
+      "prompt": "Hurdling",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "supermariotakingaselfie",
-      "prompt": "Super Mario taking a selfie",
+      "id": "kayaking",
+      "prompt": "Kayaking",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "elsabrushingtheirteeth",
-      "prompt": "Elsa brushing their teeth",
+      "id": "canoeing",
+      "prompt": "Canoeing",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "elsaplayingsoccer",
-      "prompt": "Elsa playing soccer",
+      "id": "paddleboarding",
+      "prompt": "Paddleboarding",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "elsaridingabicycle",
-      "prompt": "Elsa riding a bicycle",
+      "id": "windsurfing",
+      "prompt": "Windsurfing",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "elsaeatingspaghetti",
-      "prompt": "Elsa eating spaghetti",
+      "id": "snorkeling",
+      "prompt": "Snorkeling",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "elsaopeningapresent",
-      "prompt": "Elsa opening a present",
+      "id": "waterskiing",
+      "prompt": "Water skiing",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "elsamakingapizza",
-      "prompt": "Elsa making a pizza",
+      "id": "rockclimbing",
+      "prompt": "Rock climbing",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "elsatakingaselfie",
-      "prompt": "Elsa taking a selfie",
+      "id": "bungeejumping",
+      "prompt": "Bungee jumping",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "thegrinchbrushingtheirteeth",
-      "prompt": "The Grinch brushing their teeth",
+      "id": "skydiving",
+      "prompt": "Skydiving",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "thegrinchplayingsoccer",
-      "prompt": "The Grinch playing soccer",
+      "id": "ridingaunicycle",
+      "prompt": "Riding a unicycle",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "thegrinchridingabicycle",
-      "prompt": "The Grinch riding a bicycle",
+      "id": "milkingacow",
+      "prompt": "Milking a cow",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "thegrincheatingspaghetti",
-      "prompt": "The Grinch eating spaghetti",
+      "id": "shearingasheep",
+      "prompt": "Shearing a sheep",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "thegrinchopeningapresent",
-      "prompt": "The Grinch opening a present",
+      "id": "herdingsheep",
+      "prompt": "Herding sheep",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "thegrinchmakingapizza",
-      "prompt": "The Grinch making a pizza",
+      "id": "feedingchickens",
+      "prompt": "Feeding chickens",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "thegrinchtakingaselfie",
-      "prompt": "The Grinch taking a selfie",
+      "id": "plantingatree",
+      "prompt": "Planting a tree",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "harrypotterbrushingtheirteeth",
-      "prompt": "Harry Potter brushing their teeth",
+      "id": "pickingapples",
+      "prompt": "Picking apples",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "harrypotterplayingsoccer",
-      "prompt": "Harry Potter playing soccer",
+      "id": "mowingthelawn",
+      "prompt": "Mowing the lawn",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "harrypotterridingabicycle",
-      "prompt": "Harry Potter riding a bicycle",
+      "id": "trimmingahedge",
+      "prompt": "Trimming a hedge",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "harrypottereatingspaghetti",
-      "prompt": "Harry Potter eating spaghetti",
+      "id": "choppingwood",
+      "prompt": "Chopping wood",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "harrypotteropeningapresent",
-      "prompt": "Harry Potter opening a present",
+      "id": "sawingaplank",
+      "prompt": "Sawing a plank",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "harrypottermakingapizza",
-      "prompt": "Harry Potter making a pizza",
+      "id": "drillingahole",
+      "prompt": "Drilling a hole",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "harrypottertakingaselfie",
-      "prompt": "Harry Potter taking a selfie",
+      "id": "mixingcement",
+      "prompt": "Mixing cement",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "darthvaderbrushingtheirteeth",
-      "prompt": "Darth Vader brushing their teeth",
+      "id": "paintingaportrait",
+      "prompt": "Painting a portrait",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "darthvaderplayingsoccer",
-      "prompt": "Darth Vader playing soccer",
+      "id": "sewingabutton",
+      "prompt": "Sewing a button",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "darthvaderridingabicycle",
-      "prompt": "Darth Vader riding a bicycle",
+      "id": "knitting",
+      "prompt": "Knitting",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "darthvadereatingspaghetti",
-      "prompt": "Darth Vader eating spaghetti",
+      "id": "crocheting",
+      "prompt": "Crocheting",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "darthvaderopeningapresent",
-      "prompt": "Darth Vader opening a present",
+      "id": "typingonakeyboard",
+      "prompt": "Typing on a keyboard",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "darthvadermakingapizza",
-      "prompt": "Darth Vader making a pizza",
+      "id": "playingchess",
+      "prompt": "Playing chess",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "darthvadertakingaselfie",
-      "prompt": "Darth Vader taking a selfie",
+      "id": "dealingplayingcards",
+      "prompt": "Dealing playing cards",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "apiratebrushingtheirteeth",
-      "prompt": "A pirate brushing their teeth",
+      "id": "rollingdice",
+      "prompt": "Rolling dice",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "apirateplayingsoccer",
-      "prompt": "A pirate playing soccer",
+      "id": "shufflingcards",
+      "prompt": "Shuffling cards",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "apirateridingabicycle",
-      "prompt": "A pirate riding a bicycle",
+      "id": "conductinganorchestra",
+      "prompt": "Conducting an orchestra",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "apirateeatingspaghetti",
-      "prompt": "A pirate eating spaghetti",
+      "id": "playingatrombone",
+      "prompt": "Playing a trombone",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "apirateopeningapresent",
-      "prompt": "A pirate opening a present",
+      "id": "playingasaxophone",
+      "prompt": "Playing a saxophone",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "apiratemakingapizza",
-      "prompt": "A pirate making a pizza",
+      "id": "playingaharmonica",
+      "prompt": "Playing a harmonica",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "apiratetakingaselfie",
-      "prompt": "A pirate taking a selfie",
+      "id": "playingcymbals",
+      "prompt": "Playing cymbals",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     },
     {
-      "id": "arobotbrushingtheirteeth",
-      "prompt": "A robot brushing their teeth",
+      "id": "makingapotterybowl",
+      "prompt": "Making a pottery bowl",
       "difficulty": "easy",
-      "category": "characters",
-      "subcategory": "character-action",
+      "category": "actions",
+      "subcategory": "everyday-action",
       "age_min": 8,
       "tags": [
         "family-friendly",
-        "characters",
-        "character-action",
-        "physical-comedy",
-        "scenario",
-        "compound"
+        "actions",
+        "everyday-action",
+        "physical-action"
       ]
     }
   ]
