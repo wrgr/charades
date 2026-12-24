@@ -1,19 +1,15 @@
 # Family Charades
 
-A static, mobile-friendly charades game for multicultural families. Three gameplay buttons: Kids, Easy, Hard. Each draw consumes a unique card; no automatic recycling. Browser local storage preserves history across reloads on the same browser and origin. No account, analytics, timers or scores.
+Three gameplay buttons: Kids, Easy, Hard. Each tap reveals one random clue for silent acting (no drawing, talking, singing or sounds). No timers, teams, scoring, accounts or analytics.
 
-## Prompt library
+## Library v2
 
-Exactly 1,000 unique normalized prompt IDs: 270 Kids, 432 Easy, 298 Hard. There are 711 standalone entries and 289 acting scenarios, including compound character and animal prompts. Difficulty and age recommendations are editorial estimates. Some adult songs and films may be less universally familiar.
+Exactly 1,000 unique normalized IDs. {"kids":270,"easy":432,"hard":298}. Categories: {"animals":175,"characters":120,"movies_tv":142,"songs":161,"people":113,"actions":289}. Removed all 139 arbitrary character/animal-plus-action combinations and replaced them with standalone actions. Some adult songs and films may be less universally familiar; recognition and age tags are editorial estimates.
 
-Categories: animals (250), characters (184), movies/TV (142), songs (161), people/roles (263). Each card has a stable ID, prompt, difficulty, category, subcategory, minimum recommended age and tags.
+Each card has id, prompt, difficulty, category, subcategory, age_min, and tags. Edit library.json and run `node build.mjs` to update the embedded library in index.html.
 
-`library.json` is the editable source; `index.html` embeds a snapshot for offline use. Run `node build.mjs` after editing the library.
+## Mobile and hosting
 
-## Hosting
+Responsive iOS/Android layout with large touch targets, safe-area insets, landscape and dark mode. History persists on the same browser/origin when local storage is available; simultaneous independent devices do not share history. To reset history, clear the site's browser data. Deploy main / root via GitHub Pages.
 
-In GitHub, Settings → Pages → Deploy from a branch → main → / (root) → Save.
-
-Expected URL after deployment: https://wrgr.github.io/charades/
-
-To reset history, clear this site's data in your browser.
+Play: https://wrgr.github.io/charades/
